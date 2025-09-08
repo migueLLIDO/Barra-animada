@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #476a88;
+}
+
+.skills-box {
+    width: 500px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.skills-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.skills-header h3 {
+    font-size: 1.8em;
+    font-weight: 600;
+    color: #333;
+}
+
+.skills-body {
+    margin-top: 30px;
+}
+
+.skill-bar {
+    margin-bottom: 25px;
+}
+
+.skill-bar .info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #555;
+}
+
+.skill-bar .bar {
+    position: relative;
+    width: 100%;
+    height: 10px;
+    background: #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.skill-bar .bar span {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: #2196f3; /* Cor azul da barra */
+    border-radius: 10px;
+    width: 0; /* Começa com largura zero para a animação */
+    /* Adicionando a animação aqui com um tempo padrão e preenchimento */
+    animation: fill-bar 1s cubic-bezier(1, 0, 0.5, 1) forwards;
+}
+
+/* Animações individuais para cada barra */
+/* Definimos a largura final de cada barra dentro de um keyframe específico */
+@keyframes fill-bar {
+    to {
+        /* Esta será a largura padrão, mas será sobrescrita pelas classes específicas */
+        width: 0; 
+    }
+}
+
+.skill-bar .bar .html {
+    animation: html-fill 1s cubic-bezier(1, 0, 0.5, 1) forwards;
+}
+@keyframes html-fill {
+    100% { width: 90%; }
+}
+
+.skill-bar .bar .css {
+    animation: css-fill 1s cubic-bezier(1, 0, 0.5, 1) forwards;
+}
+@keyframes css-fill {
+    100% { width: 70%; }
+}
+
+.skill-bar .bar .js {
+    animation: js-fill 1s cubic-bezier(1, 0, 0.5, 1) forwards;
+}
+@keyframes js-fill {
+    100% { width: 50%; }
+}
+
+.skill-bar .bar .node {
+    animation: node-fill 1s cubic-bezier(1, 0, 0.5, 1) forwards;
+}
+@keyframes node-fill {
+    100% { width: 30%; }
+}
